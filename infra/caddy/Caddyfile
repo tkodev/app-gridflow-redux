@@ -1,0 +1,8 @@
+{$PUBLIC_HOST} {
+  handle_path /api/v1/* {
+    reverse_proxy api:3101
+  }
+  handle {
+    reverse_proxy web:3100
+  }
+}

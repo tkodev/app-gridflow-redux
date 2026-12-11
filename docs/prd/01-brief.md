@@ -1,21 +1,30 @@
 # Brief
 
-## What it is
+Status: proposed, pending owner review. Research date: 2026-11-03.
 
-GridFlow is a visual Instagram content planning platform. Plan and arrange your feed in a
-true-to-life grid preview, so your profile always looks exactly the way you intend.
+Build a web and iOS content planner with Preview's functional breadth, without billing,
+subscriptions, paid tiers, or feature entitlements. Working name: Gridflow.
 
-## Scope
+The owner's explicit requirements are multiple Instagram accounts per user; sign up,
+sign in, password recovery, sign out; drag-and-drop planning linked to scheduling;
+automatic conflict resolution across scheduled posts; and optional post dates.
 
-**MVP:** a mockup and planning tool — arrange and preview a feed grid before posting
-anywhere. **Stretch (post-MVP):** direct Instagram connection and scheduling; cron
-infrastructure for scheduled posting is reserved for this stretch phase.
+Use Turborepo, the owner's usual Next.js stack, Expo for iOS, a structured NestJS backend,
+Supabase, and Docker Compose with an optional local Supabase environment.
 
-## Who it's for
+Full parity is the destination. Milestones sequence delivery; they do not remove features.
+Features dependent on external APIs or licensed content remain tracked until proven or
+an explicit alternative is approved. Recreate workflows with original implementation
+and assets. Do not copy Preview's proprietary presets, caption corpus, music, or branding.
 
-Not yet documented — TBD. (No audience/persona material exists yet beyond the product
-description above; fill in before relying on this section.)
+Primary inventory: [Preview research](../research/preview.md).
+Proposed behavior: [Solution](03-solution.md).
+Implementation sequence: [Plan](06-plan.md).
 
-## References
+## Existing project
 
-Figma link not yet available — see `04-design.md`.
+`/Users/xuser/repos/tkodev/gridflow-app-v1` is a separate, clean checkout with a Next.js
+planner and Supabase integration. Its PRD limits the MVP to mock planning and reserves
+Instagram scheduling for later. It has no documented milestone graph. This proposal
+does not change that repository. Whether to migrate reusable code or evolve it in place
+is pending owner choice. This directory currently contains discovery documents only.

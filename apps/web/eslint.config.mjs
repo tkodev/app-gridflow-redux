@@ -5,6 +5,12 @@ export default defineConfig([
   globalIgnores(['.next/**', 'out/**', 'build/**', 'next-env.d.ts']),
   ...tkodevConfig,
   {
+    files: ['src/app/**/{layout,page}.tsx'],
+    rules: {
+      'import/no-default-export': 'off'
+    }
+  },
+  {
     files: ['**/*.{ts,tsx}'],
     rules: {
       'no-restricted-imports': [

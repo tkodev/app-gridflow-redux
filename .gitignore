@@ -53,3 +53,15 @@ next-env.d.ts
 
 # Agent tooling - machine-local state, not shared config
 /.claude/
+
+# Monorepo build and native outputs
+**/node_modules/
+**/.next/
+**/dist/
+**/coverage/
+**/.expo/
+**/ios/
+**/android/
+.turbo/
+supabase/.temp/
+supabase/.branches/

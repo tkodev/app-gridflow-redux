@@ -1,0 +1,10 @@
+.git
+**/node_modules
+**/.next
+**/dist
+**/.turbo
+**/.expo
+**/ios
+**/android
+**/.env*
+**/*.tsbuildinfo

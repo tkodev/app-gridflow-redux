@@ -1,0 +1,2 @@
+-- Accounts and media are user-owned. No shared credentials or private media are seeded.
+-- Sign up in the web app, confirm through the local mail inbox, and create profiles.

@@ -1,0 +1,7 @@
+{
+  "name": "@gridflow/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { "./eslint": "./eslint.mjs", "./typescript": "./tsconfig.json" }
+}
